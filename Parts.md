@@ -1,0 +1,1 @@
+* [USB CHIP](https://hackaday.com/2018/10/03/new-part-day-the-fifty-cent-usb-chip/)
